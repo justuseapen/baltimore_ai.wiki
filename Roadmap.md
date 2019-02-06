@@ -8,4 +8,7 @@ MVP Items
 - [ ] Administrators can publish job listings
 - [ ] Administrators receive emails about listings getting published
 - [ ] Administrators receive emails about job applications
+- [ ] Published listings get posted to twitter
+- [ ] Published listings get posted to slack
 - [ ] Job seekers can apply to jobs (cover letter, resume)
+- [ ] CI tooling
