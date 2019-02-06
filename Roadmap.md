@@ -1,0 +1,11 @@
+MVP Items
+- [ ] Visitors get an overview of the meetup
+- [ ] Visitors can register using Google
+- [ ] Visitors can register using LinkedIn
+- [ ] Visitors can register using email and password
+- [ ] Employers can post jobs (title, company, location, description)
+- [ ] Administrators receive emails about new listings
+- [ ] Administrators can publish job listings
+- [ ] Administrators receive emails about listings getting published
+- [ ] Administrators receive emails about job applications
+- [ ] Job seekers can apply to jobs (cover letter, resume)
